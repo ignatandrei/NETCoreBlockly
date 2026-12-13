@@ -441,5 +441,11 @@
         "description":  "example for objects",
         "categories":  "array",
         "blocks":  "object_create;text;math_number;text_print;object_get;object_set"
+    },
+    {
+        "id":  "trig",
+        "description":  "trigonometrical functions sin cos tan asin acos atan and atan2",
+        "categories":  "math;trig",
+        "blocks":  "text_print;math_trig;math_atan2;math_number;text"
     }
 ]
